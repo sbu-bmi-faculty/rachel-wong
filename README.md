@@ -14,7 +14,7 @@ This is a plain HTML/CSS site with no build step. It is hosted free on GitHub Pa
 
 ## Before going live: fill in the placeholders
 Search the files for `TODO`:
-1. **Photo:** add `images/profile.jpg`, ideally about 440×520 px in portrait orientation. Then change `src="images/profile.svg"` to `src="images/profile.jpg"` in `index.html`.
+1. **Photo:** to change it, replace `images/profile.jpg` with a new portrait photo of the same name.
 2. **Contact:** in `index.html`, replace `[email]`, `[office / room]` and `[phone]`.
 3. **Profile links:** in `index.html` and `publications.html`, uncomment the Google Scholar, PubMed, LinkedIn and CV links and fill them in.
 
